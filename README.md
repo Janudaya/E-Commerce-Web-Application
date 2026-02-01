@@ -102,5 +102,43 @@ This application allows users to browse products, manage carts, place orders, an
 ---
 
 ## 📂 Project Structure
+/ecommerce
+│── /admin
+│── /assets
+│── /config
+│── /includes
+│── /uploads
+│── index.php
+│── login.php
+│── register.php
+│── cart.php
+│── checkout.php
 
+
+---
+
+## ⚙️ Installation
+
+1. Clone the repository  
+2. Import the database (`.sql` file) into MySQL  
+3. Configure database credentials in `config.php`  
+4. Run the project on XAMPP / WAMP / LAMP  
+5. Access via browser  
+
+---
+
+## 📌 Future Enhancements
+- Multi-language support
+- Multi-currency support
+- REST API integration
+- Mobile app integration
+
+---
+
+## 📄 License
+This project is for **educational purposes** and can be modified freely.
+
+---
+
+### 👨‍💻 Developed with ❤️ using PHP
 
